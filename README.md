@@ -17,7 +17,7 @@
 
 :man_student: &nbsp; ***Undergraduate in the Department of Electrical and Computer Engineering, The Open University of Sri Lanka.***
 
-:briefcase: &nbsp; ***Inetrn Machine Learning Engineer @ SilverlineIT<br />*** <br/>
+:briefcase: &nbsp; ***AI Engineer @ Innovoo Solutions<br />*** <br/>
 :computer: &nbsp;Have hands-on experience with Modeling, Training, and Deploying Deep Learning and Machine Learning algorithms related to NLP/NLU, Data Science.<br> <br>
 
   - Deep Learning: Proficient in building and fine-tuning neural network models.
